@@ -1,0 +1,59 @@
+---
+import { logos } from 'virtual:starlight/user-images';
+import config from 'virtual:starlight/user-config';
+
+const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute;
+const darkLogo = logos.dark;
+const lightLogo = config.logo && !('src' in config.logo) ? logos.light : undefined;
+---
+
+<a href={siteTitleHref} class="site-title sl-flex">
+	{
+		config.logo && darkLogo && (
+			<span class="site-title-logo" aria-hidden="true">
+				<img
+					id="site-title-logo"
+					class="site-title-logo-image"
+					alt={config.logo.alt}
+					src={darkLogo.src}
+					width={darkLogo.width}
+					height={darkLogo.height}
+					data-dark-src={darkLogo.src}
+					data-dark-width={darkLogo.width}
+					data-dark-height={darkLogo.height}
+					data-light-src={lightLogo?.src}
+					data-light-width={lightLogo?.width}
+					data-light-height={lightLogo?.height}
+				/>
+			</span>
+		)
+	}
+	<span class:list={{ 'site-title-text': !config.logo?.replacesTitle, 'sr-only': config.logo?.replacesTitle }} translate="no">
+		<span class="brand-python">Python</span>
+		<span class="brand-rest">by</span>
+		<span class="brand-cookie">Tough Cookie</span>
+	</span>
+</a>
+
+<script is:inline>
+	const logo = document.getElementById('site-title-logo');
+	if (logo instanceof HTMLImageElement) {
+		const applyLogoForTheme = () => {
+			const isLight = document.documentElement.dataset.theme === 'light';
+			const src = isLight ? logo.dataset.lightSrc : logo.dataset.darkSrc;
+			const width = isLight ? logo.dataset.lightWidth : logo.dataset.darkWidth;
+			const height = isLight ? logo.dataset.lightHeight : logo.dataset.darkHeight;
+
+			if (src) logo.src = src;
+			if (width) logo.width = Number(width);
+			if (height) logo.height = Number(height);
+		};
+
+		applyLogoForTheme();
+
+		new MutationObserver(applyLogoForTheme).observe(document.documentElement, {
+			attributes: true,
+			attributeFilter: ['data-theme'],
+		});
+	}
+</script>
