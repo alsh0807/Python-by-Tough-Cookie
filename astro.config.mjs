@@ -26,10 +26,10 @@ export default defineConfig({
 				root: { label: '한국어', lang: 'ko' },
 			},
 			components: {
-				SiteTitle: './src/components/SiteTitle.astro',
+				SiteTitle: './src/components/site-title.astro',
 			},
 			customCss: ['./src/styles/custom.scss'],
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
+			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/alsh0807/Python-by-Tough-Cookie' }],
 			sidebar: [
 				{
 					label: 'Guides',

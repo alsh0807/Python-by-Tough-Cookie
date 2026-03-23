@@ -1,6 +1,6 @@
 ﻿# Python by Tough Cookie
 
-A Python guide for First-time Coder — Documentation site built with Astro and Starlight.
+> A Python guide for First-time Coder — Documentation site built with Astro and Starlight.
 
 ## Local Development
 
@@ -28,7 +28,6 @@ Production output is generated in `dist/`.
 ├── src/
 │   ├── assets/               # Images such as logos
 │   ├── components/           # Starlight component overrides
-│   │   └── SiteTitle.astro   # Custom header title component
 │   ├── content/
 │   │   └── docs/             # Documentation content
 │   │       ├── index.mdx     # Landing page
@@ -40,12 +39,6 @@ Production output is generated in `dist/`.
 ├── package.json              # Scripts and dependencies
 └── tsconfig.json             # TypeScript config
 ```
-
-## Notes
-
-- Main docs content lives in `src/content/docs`.
-- Site-level styling is managed in `src/styles/custom.scss`.
-- The header title is customized in `src/components/SiteTitle.astro`.
 
 ## Acknowledgements
 

@@ -2,6 +2,15 @@
 
 :root {
   --sl-font: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --sl-color-accent-low: #183a5c;
+  --sl-color-accent: #7aa6d9;
+  --sl-color-accent-high: #dce9f8;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #dce9f8;
+  --sl-color-accent: #7aa6d9;
+  --sl-color-accent-high: #315e92;
 }
 
 html,
@@ -46,7 +55,7 @@ textarea {
 .site-title-text {
   display: inline-flex;
   align-items: center;
-  gap: 0.18em;
+  gap: 0.28em;
   min-height: 2rem;
   overflow: hidden;
 }
