@@ -44,3 +44,7 @@ Production output is generated in `dist/`.
 
 Built with Astro and Starlight.
 UI customization were assisted by OpenAI Codex.
+
+## License
+
+MIT
