@@ -1,0 +1,14 @@
+.chapter-card-content {
+  text-align: left;
+  line-height: 1.7;
+}
+
+.chapter-card-content p {
+  margin: 0;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.chapter-card-content p + p {
+  margin-top: 0.55rem;
+}
