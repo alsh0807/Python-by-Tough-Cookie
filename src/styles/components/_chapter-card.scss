@@ -1,6 +1,14 @@
+.chapter-grid .card {
+  justify-content: center;
+}
+
+.chapter-grid .title {
+  gap: 0.8rem;
+}
+
 .chapter-card-content {
   text-align: left;
-  line-height: 1.7;
+  line-height: 1.6;
 }
 
 .chapter-card-content p {
@@ -10,5 +18,5 @@
 }
 
 .chapter-card-content p + p {
-  margin-top: 0.55rem;
+  margin-top: 0.45rem;
 }

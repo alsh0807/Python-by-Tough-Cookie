@@ -34,15 +34,8 @@ export default defineConfig({
           social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/alsh0807/Python-by-Tough-Cookie' }],
           sidebar: [
               {
-                  label: 'Guides',
-                  items: [
-                      // Each item here is one entry in the navigation menu.
-                      { label: 'Example Guide', slug: 'guides/example' },
-                  ],
-              },
-              {
-                  label: 'Reference',
-                  autogenerate: { directory: 'reference' },
+                  label: '시작하기',
+                  autogenerate: { directory: 'getting-started' },
               },
           ],
       }),
