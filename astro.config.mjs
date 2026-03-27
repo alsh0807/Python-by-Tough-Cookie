@@ -15,7 +15,7 @@ export default defineConfig({
           },
       }),
       starlight({
-          title: 'Python by Tough Cookie',
+          title: 'Python by Tough Cookie Dev',
           description: 'A Python guide for First-time Coder',
           logo: {
               light: './src/assets/logo-light.svg',
@@ -37,6 +37,10 @@ export default defineConfig({
                   label: '시작하기',
                   autogenerate: { directory: 'getting-started' },
               },
+              {
+                label: '코드로 생각하기',
+                autogenerate: { directory: 'thinking-in-code' }
+              }
           ],
       }),
 	],
