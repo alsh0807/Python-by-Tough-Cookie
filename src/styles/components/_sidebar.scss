@@ -1,0 +1,23 @@
+.sidebar-content ul ul summary {
+  padding: 0.3em var(--sl-sidebar-item-padding-inline);
+}
+
+.sidebar-content ul ul summary .large {
+  font-size: var(--sl-text-sm);
+  font-weight: 400;
+  color: var(--sl-color-gray-2);
+}
+
+.sidebar-content a[data-short-label] > span {
+  display: none;
+}
+
+.sidebar-content a[data-short-label]::before {
+  content: attr(data-short-label);
+}
+
+.sidebar-content ul ul summary:hover .large,
+.sidebar-content ul ul summary:focus-visible .large,
+.sidebar-content ul ul details[open] > summary .large {
+  color: var(--sl-color-white);
+}
